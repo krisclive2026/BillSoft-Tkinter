@@ -1,0 +1,38 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# PyInstaller generated files
+build/
+dist/
+
+# License data
+license.dat
+*.clk
+*.ses
+.KRISCBilldata/
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Environment and secrets
+.env
+.env.*
+*.pem
+*.key
+*private*
+
+# Logs and backups
+*.log
+*.bak
+*.old
+
+# Editor files
+.vscode/
+.idea/
